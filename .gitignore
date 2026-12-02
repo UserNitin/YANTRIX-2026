@@ -1,0 +1,40 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+web/node_modules/
+web/.next/
+web/out/
+.next/
+dist/
+
+# Local env inside web
+web/.env.local
+web/.env
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.pem
+
+# Vercel
+.vercel
+web/.vercel
+
+# Logs / misc
+*.log
+npm-debug.log*
+.pnpm-debug.log*

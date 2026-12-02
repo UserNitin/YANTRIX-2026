@@ -1,0 +1,168 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --ink: #12252f;
+  --muted: #5b6f78;
+  --panel: #f7fafb;
+  --line: rgba(18, 37, 47, 0.1);
+  --teal: #0f6e56;
+  --teal-deep: #0a4d3c;
+  --navy: #1f4e79;
+  --amber: #d97706;
+  --shadow: 0 18px 40px rgba(18, 37, 47, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  color: var(--ink);
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(15, 110, 86, 0.14), transparent 55%),
+    radial-gradient(900px 420px at 100% 0%, rgba(31, 78, 121, 0.12), transparent 50%),
+    linear-gradient(180deg, #dfe8ec 0%, #e8eef1 42%, #d8e3e8 100%);
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-family: "Fraunces", Georgia, serif;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+}
+
+.brand-hero {
+  border-radius: 22px;
+  padding: 1.4rem 1.6rem 1.5rem;
+  color: #f7f4ec;
+  background:
+    linear-gradient(135deg, rgba(15, 110, 86, 0.95), rgba(31, 78, 121, 0.92)),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  box-shadow: var(--shadow);
+  animation: rise 0.7s ease both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.tab-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: white;
+  color: var(--teal-deep);
+  border-color: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.chip {
+  background: rgba(15, 110, 86, 0.08);
+  border: 1px solid rgba(15, 110, 86, 0.18);
+  color: var(--teal-deep);
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background: rgba(15, 110, 86, 0.14);
+}
+
+.sql-box {
+  background: #13251f;
+  color: #d7ebe2;
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+
+.activity-item {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 0.65rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line);
+  animation: fade-in 0.35s ease both;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+}
+
+.activity-stage {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal);
+  padding-top: 0.15rem;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.data-table th,
+.data-table td {
+  text-align: left;
+  padding: 0.55rem 0.65rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.data-table th {
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.markdown-lite p {
+  margin: 0 0 0.55rem;
+}
+
+.markdown-lite strong {
+  color: var(--teal-deep);
+}
